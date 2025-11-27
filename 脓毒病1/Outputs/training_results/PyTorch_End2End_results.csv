@@ -1,0 +1,103 @@
+PPV,NPV,Accuracy,Sensitivity,Specificity,F1,TP,TN,FP,FN,model_name,imputation_method,dataset,model_path,model_object,scaler
+75.0853242320819,68.83720930232559,72.44094488188976,76.65505226480836,66.9683257918552,75.86206896551724,220,148,73,67,PyTorch_End2End,zero,PhysioNet_A,Outputs/trained_models\PyTorch_End2End\zero\PhysioNet_A_model.pkl,"EnhancedTorchClassifierWrapper(alpha=0.9, beta=0.3, decision_threshold=0.45,
+                               dropout=0.2, epochs=250,
+                               hidden_dims=(256, 128, 64), input_dim=33,
+                               label_smoothing=0.03, latent_dim=20,
+                               loss_type='balanced', patience=40)",StandardScaler()
+82.62711864406779,67.74193548387096,77.5,82.97872340425532,67.2,82.80254777070064,195,84,41,40,PyTorch_End2End,zero,PhysioNet_B,Outputs/trained_models\PyTorch_End2End\zero\PhysioNet_B_model.pkl,"EnhancedTorchClassifierWrapper(alpha=0.85, beta=0.2, decision_threshold=0.48,
+                               dropout=0.15, epochs=200,
+                               hidden_dims=(160, 80, 40), input_dim=33,
+                               label_smoothing=0.02, latent_dim=12,
+                               learning_rate=0.003, loss_type='balanced',
+                               patience=30, weight_decay=0.0001)",StandardScaler()
+80.0,83.33333333333334,82.6086956521739,57.14285714285714,93.75,66.66666666666666,16,60,4,12,PyTorch_End2End,zero,FHC,Outputs/trained_models\PyTorch_End2End\zero\FHC_model.pkl,"EnhancedTorchClassifierWrapper(alpha=0.6, beta=0.7, decision_threshold=0.42,
+                               dropout=0.25, epochs=400, focal_alpha=2.5,
+                               focal_gamma=2.5, focal_loss=True,
+                               hidden_dims=(64, 32), input_dim=30,
+                               label_smoothing=0.08, learning_rate=0.0002,
+                               loss_type='balanced', use_smote=True)",StandardScaler()
+73.95833333333334,66.36363636363637,70.66929133858267,74.21602787456446,66.06334841628959,74.08695652173914,213,146,75,74,PyTorch_End2End,mean,PhysioNet_A,Outputs/trained_models\PyTorch_End2End\mean\PhysioNet_A_model.pkl,"EnhancedTorchClassifierWrapper(alpha=0.9, beta=0.3, decision_threshold=0.45,
+                               dropout=0.2, epochs=250,
+                               hidden_dims=(256, 128, 64), input_dim=33,
+                               label_smoothing=0.03, latent_dim=20,
+                               loss_type='balanced', patience=40)",StandardScaler()
+84.42622950819673,75.0,81.38888888888889,87.65957446808511,69.6,86.0125260960334,206,87,38,29,PyTorch_End2End,mean,PhysioNet_B,Outputs/trained_models\PyTorch_End2End\mean\PhysioNet_B_model.pkl,"EnhancedTorchClassifierWrapper(alpha=0.85, beta=0.2, decision_threshold=0.48,
+                               dropout=0.15, epochs=200,
+                               hidden_dims=(160, 80, 40), input_dim=33,
+                               label_smoothing=0.02, latent_dim=12,
+                               learning_rate=0.003, loss_type='balanced',
+                               patience=30, weight_decay=0.0001)",StandardScaler()
+41.17647058823529,82.92682926829268,59.78260869565217,75.0,53.125,53.16455696202531,21,34,30,7,PyTorch_End2End,mean,FHC,Outputs/trained_models\PyTorch_End2End\mean\FHC_model.pkl,"EnhancedTorchClassifierWrapper(alpha=0.6, beta=0.7, decision_threshold=0.42,
+                               dropout=0.25, epochs=400, focal_alpha=2.5,
+                               focal_gamma=2.5, focal_loss=True,
+                               hidden_dims=(64, 32), input_dim=30,
+                               label_smoothing=0.08, learning_rate=0.0002,
+                               loss_type='balanced', use_smote=True)",StandardScaler()
+73.10344827586206,65.59633027522935,69.88188976377953,73.86759581881533,64.70588235294117,73.48353552859619,212,143,78,75,PyTorch_End2End,gc,PhysioNet_A,Outputs/trained_models\PyTorch_End2End\gc\PhysioNet_A_model.pkl,"EnhancedTorchClassifierWrapper(alpha=0.9, beta=0.3, decision_threshold=0.45,
+                               dropout=0.2, epochs=250,
+                               hidden_dims=(256, 128, 64), input_dim=33,
+                               label_smoothing=0.03, latent_dim=20,
+                               loss_type='balanced', patience=40)",StandardScaler()
+83.53909465020575,72.64957264957265,80.0,86.38297872340426,68.0,84.93723849372385,203,85,40,32,PyTorch_End2End,gc,PhysioNet_B,Outputs/trained_models\PyTorch_End2End\gc\PhysioNet_B_model.pkl,"EnhancedTorchClassifierWrapper(alpha=0.85, beta=0.2, decision_threshold=0.48,
+                               dropout=0.15, epochs=200,
+                               hidden_dims=(160, 80, 40), input_dim=33,
+                               label_smoothing=0.02, latent_dim=12,
+                               learning_rate=0.003, loss_type='balanced',
+                               patience=30, weight_decay=0.0001)",StandardScaler()
+45.23809523809524,82.0,65.21739130434783,67.85714285714286,64.0625,54.285714285714285,19,41,23,9,PyTorch_End2End,gc,FHC,Outputs/trained_models\PyTorch_End2End\gc\FHC_model.pkl,"EnhancedTorchClassifierWrapper(alpha=0.6, beta=0.7, decision_threshold=0.42,
+                               dropout=0.25, epochs=400, focal_alpha=2.5,
+                               focal_gamma=2.5, focal_loss=True,
+                               hidden_dims=(64, 32), input_dim=30,
+                               label_smoothing=0.08, learning_rate=0.0002,
+                               loss_type='balanced', use_smote=True)",StandardScaler()
+75.52447552447552,68.01801801801803,72.24409448818898,75.26132404181185,68.32579185520362,75.39267015706807,216,151,70,71,PyTorch_End2End,knn,PhysioNet_A,Outputs/trained_models\PyTorch_End2End\knn\PhysioNet_A_model.pkl,"EnhancedTorchClassifierWrapper(alpha=0.9, beta=0.3, decision_threshold=0.45,
+                               dropout=0.2, epochs=250,
+                               hidden_dims=(256, 128, 64), input_dim=33,
+                               label_smoothing=0.03, latent_dim=20,
+                               loss_type='balanced', patience=40)",StandardScaler()
+84.54935622317596,70.07874015748031,79.44444444444444,83.82978723404256,71.2,84.1880341880342,197,89,36,38,PyTorch_End2End,knn,PhysioNet_B,Outputs/trained_models\PyTorch_End2End\knn\PhysioNet_B_model.pkl,"EnhancedTorchClassifierWrapper(alpha=0.85, beta=0.2, decision_threshold=0.48,
+                               dropout=0.15, epochs=200,
+                               hidden_dims=(160, 80, 40), input_dim=33,
+                               label_smoothing=0.02, latent_dim=12,
+                               learning_rate=0.003, loss_type='balanced',
+                               patience=30, weight_decay=0.0001)",StandardScaler()
+45.09803921568628,87.8048780487805,64.13043478260869,82.14285714285714,56.25,58.22784810126582,23,36,28,5,PyTorch_End2End,knn,FHC,Outputs/trained_models\PyTorch_End2End\knn\FHC_model.pkl,"EnhancedTorchClassifierWrapper(alpha=0.6, beta=0.7, decision_threshold=0.42,
+                               dropout=0.25, epochs=400, focal_alpha=2.5,
+                               focal_gamma=2.5, focal_loss=True,
+                               hidden_dims=(64, 32), input_dim=30,
+                               label_smoothing=0.08, learning_rate=0.0002,
+                               loss_type='balanced', use_smote=True)",StandardScaler()
+72.75862068965517,65.13761467889908,69.48818897637796,73.5191637630662,64.25339366515837,73.13691507798961,211,142,79,76,PyTorch_End2End,mice,PhysioNet_A,Outputs/trained_models\PyTorch_End2End\mice\PhysioNet_A_model.pkl,"EnhancedTorchClassifierWrapper(alpha=0.9, beta=0.3, decision_threshold=0.45,
+                               dropout=0.2, epochs=250,
+                               hidden_dims=(256, 128, 64), input_dim=33,
+                               label_smoothing=0.03, latent_dim=20,
+                               loss_type='balanced', patience=40)",StandardScaler()
+81.85654008438819,66.66666666666666,76.66666666666667,82.5531914893617,65.60000000000001,82.20338983050848,194,82,43,41,PyTorch_End2End,mice,PhysioNet_B,Outputs/trained_models\PyTorch_End2End\mice\PhysioNet_B_model.pkl,"EnhancedTorchClassifierWrapper(alpha=0.85, beta=0.2, decision_threshold=0.48,
+                               dropout=0.15, epochs=200,
+                               hidden_dims=(160, 80, 40), input_dim=33,
+                               label_smoothing=0.02, latent_dim=12,
+                               learning_rate=0.003, loss_type='balanced',
+                               patience=30, weight_decay=0.0001)",StandardScaler()
+47.05882352941176,90.2439024390244,66.30434782608695,85.71428571428571,57.8125,60.75949367088608,24,37,27,4,PyTorch_End2End,mice,FHC,Outputs/trained_models\PyTorch_End2End\mice\FHC_model.pkl,"EnhancedTorchClassifierWrapper(alpha=0.6, beta=0.7, decision_threshold=0.42,
+                               dropout=0.25, epochs=400, focal_alpha=2.5,
+                               focal_gamma=2.5, focal_loss=True,
+                               hidden_dims=(64, 32), input_dim=30,
+                               label_smoothing=0.08, learning_rate=0.0002,
+                               loss_type='balanced', use_smote=True)",StandardScaler()
+73.83512544802868,64.62882096069869,69.68503937007874,71.77700348432056,66.9683257918552,72.79151943462897,206,148,73,81,PyTorch_End2End,svd,PhysioNet_A,Outputs/trained_models\PyTorch_End2End\svd\PhysioNet_A_model.pkl,"EnhancedTorchClassifierWrapper(alpha=0.9, beta=0.3, decision_threshold=0.45,
+                               dropout=0.2, epochs=250,
+                               hidden_dims=(256, 128, 64), input_dim=33,
+                               label_smoothing=0.03, latent_dim=20,
+                               loss_type='balanced', patience=40)",StandardScaler()
+85.04273504273505,71.42857142857143,80.27777777777779,84.68085106382979,72.0,84.86140724946695,199,90,35,36,PyTorch_End2End,svd,PhysioNet_B,Outputs/trained_models\PyTorch_End2End\svd\PhysioNet_B_model.pkl,"EnhancedTorchClassifierWrapper(alpha=0.85, beta=0.2, decision_threshold=0.48,
+                               dropout=0.15, epochs=200,
+                               hidden_dims=(160, 80, 40), input_dim=33,
+                               label_smoothing=0.02, latent_dim=12,
+                               learning_rate=0.003, loss_type='balanced',
+                               patience=30, weight_decay=0.0001)",StandardScaler()
+30.681818181818183,75.0,32.608695652173914,96.42857142857143,4.6875,46.55172413793103,27,3,61,1,PyTorch_End2End,svd,FHC,Outputs/trained_models\PyTorch_End2End\svd\FHC_model.pkl,"EnhancedTorchClassifierWrapper(alpha=0.6, beta=0.7, decision_threshold=0.42,
+                               dropout=0.25, epochs=400, focal_alpha=2.5,
+                               focal_gamma=2.5, focal_loss=True,
+                               hidden_dims=(64, 32), input_dim=30,
+                               label_smoothing=0.08, learning_rate=0.0002,
+                               loss_type='balanced', use_smote=True)",StandardScaler()
